@@ -149,11 +149,11 @@ Source: accelbyte.io/blog/managing-your-users-with-accelbyte-iam-and-admin-porta
 | **Private Cloud** | Single-tenant dedicated cluster | Higher — custom configurations, enterprise-level compliance |
 | **Enterprise (Private Cloud)** | Bring Your Own AWS environment | Highest — own infrastructure, AccelByte operates on top |
 
-### Pricing Structure (as of 2025)
-- **Shared Cloud Complete**: $100/month base + usage (PCCU-based tiered pricing)
-- **Private Cloud Complete**: $3,500/month/environment + usage
-- **Shared Cloud free trial**: up to 25,000 play hours or 90 days
-- **Usage pricing** scales by Peak Concurrent Users (PCCU): $0.0224–$0.11/user/day depending on tier and volume
+### Pricing Structure (as of 2026-12, accelbyte.io/ags-pricing)
+- **Public Cloud**: no monthly subscription; billed per PCCU per day. Packages: Foundations, Online, Multiplayer, Complete
+- **Free tier**: first 30 PCCU a day free on every package; no credit card required to start
+- **Usage pricing**, per PCCU per day, bands 31–5K / 5K–25K / 25K–125K / 125K–250K / 250K+: Foundations $0.0124–$0.0084; Online $0.0248–$0.0168; Multiplayer $0.0770–$0.0314; Complete $0.1100–$0.0560
+- **Private Cloud**: from $1,500 (Foundations), $2,500 (Online, Multiplayer), $3,500 (Complete) per month per environment, plus usage
 - **Support tiers**: Community (free) → Standard ($1,000/month) → Professional ($5,500/month) → Enterprise (custom)
 
 ### Infrastructure Details
