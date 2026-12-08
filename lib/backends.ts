@@ -182,7 +182,7 @@ export const backends: Backend[] = [
     lastUpdated: '2026-12',
     sources: [
       { label: 'Pricing', url: 'https://developer.microsoft.com/en-us/games/products/playfab/pricing' },
-      { label: 'Evaluation Mode', url: 'https://learn.microsoft.com/en-us/gaming/playfab/pricing/development-mode' },
+      { label: 'Evaluation Mode', url: 'https://docs.xbox.com/services/playfab/pricing/evaluation-mode' },
       { label: 'Documentation', url: 'https://learn.microsoft.com/en-us/gaming/playfab/what-is-playfab' },
       { label: 'SDKs', url: 'https://playfab.com/engineer/' },
     ],
